@@ -1,41 +1,305 @@
-# AISEC local comittee management system
+Almanac  
 
----
+You need to enable JavaScript to run this app.
 
-<!-- 
-This is a sample image, to show how to add images to your page. To learn more options, please refer [this](https://projects.ce.pdn.ac.lk/docs/faq/how-to-add-an-image/)
+# Project Plan
 
-![Sample Image](./images/sample.png)
- -->
-<div class="figure container">
-<img class="mx-auto d-block" src="./images/aiesec_logo.png" alt="Sample Image" width="300" />
-<!-- <p class="caption text-center">Aiesec</p> -->
-</div>
+#### How to use this template
 
-## Team
--  e19275, Peeris M.S., [email](mailto:e19275@eng.pdn.ac.lk)
--  e18059, De Silva D.M., [email](mailto:e18059@eng.pdn.ac.lk)
--  e19366, Senevirathne W.A.M.P., [email](mailto:e19366@eng.pdn.ac.lk)
--  e19029, Avinash K.T.D., [email](mailto:e19029@eng.pdn.ac.lk)
+*   Follow, and then remove, the instructions and examples highlighted in yellow.
+    
+*   Add relevant information for your team/company.
+    
+*   Share your new doc with your team.
+    
+*   Enjoy the time you saved!
+    
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Other Sub Topics](#other-sub-topics)
-3. [Links](#links)
+## [**🛰️**](https://emojipedia.org/satellite/) Project Overview
 
----
+_Fill out the overview with a summary of each project component after they have been completed below._
 
-## Introduction
+#### Project Goal
 
- description of the real world problem and solution, impact
+What is the goal of the project? The goal should be as specific as possible.
 
-## Other Sub Topics
+#### Scope
 
-.....
+What are the boundaries of this project? The scope of the project should be as specific as possible.
 
-## Links
+#### Process
 
-- [Project Repository](https://github.com/cepdnaclk/{{ page.repository-name }}){:target="_blank"}
-- [Project Page](https://cepdnaclk.github.io/{{ page.repository-name}}){:target="_blank"}
-- [Department of Computer Engineering](http://www.ce.pdn.ac.lk/)
-- [University of Peradeniya](https://eng.pdn.ac.lk/)
+Outline the specific process and order of events for implementing the plan: what, who, how, when, and where.
+
+#### Deliverables
+
+Explain exactly what will be delivered.
+
+#### Resources
+
+What are the necessary resources that you plan to use to deliver the final product? Include software, capital, tools, human resources, etc.
+
+#### Potential Blockers
+
+What factors might hinder your ability to complete the project on time? What will you do to mitigate those factors?
+
+#### Deadlines
+
+What are the specific deadlines for this project? They should include a specific date and time with each specific deliverable.
+
+#### Stakeholders
+
+Who is involved in this project? This should include who will be completing the project, what specific role each individual will play, who will benefit from the project being complete, and any other individual/team/company that is relevant to the planning, execution, and outcome of the project.
+
+  
+
+## [🥅](https://emojipedia.org/goal-net/) Project Goal
+
+Example: 'Create a doc of a project plan template that includes all the relevant framework and all components required to run a successful project.
+
+  
+
+*   \[Project Goal\]
+    
+
+  
+
+## 🔭 Scope
+
+Example: 'This doc will cover all components of running a successful project, with a template framework to allow the users to enter their own project information.
+
+  
+
+*   \[Project Scope\]
+    
+
+  
+
+## [✅](https://emojipedia.org/check-mark-button/) Process
+
+**Stage 1: Research**
+
+*   Conduct internet research to find the best project plan templates
+    
+*   Compile all relevant components of the best project plans into this doc
+    
+
+  
+
+**Stage 2: Draft**
+
+*   Draft examples of each project planning component
+    
+*   Include examples for each component
+    
+*   Include a space for the user to use this doc as a template
+    
+
+  
+
+**Stage 3: Review & Edit**
+
+*   Have this document reviewed for feedback
+    
+*   Make iterations from feedback
+    
+
+  
+
+**Stage 4: Publish**
+
+*   Publish doc to Almanac Core
+    
+
+  
+
+## [🚚](https://emojipedia.org/delivery-truck/) Deliverables
+
+Example: A published Almanac doc that is copyable and usable, and includes all components to complete a successful project.
+
+  
+
+*   \[Deliverable #1\]
+    
+
+*   \[Deliverable #2\]
+    
+
+*   \[Deliverable #3\]
+    
+
+  
+
+## [🏗️](https://emojipedia.org/building-construction/) Resources
+
+Example: 'One Growth Manager (Name), one developer (Name).
+
+  
+
+*   \[Resource #1\]
+    
+
+*   \[Resource #2\]
+    
+
+*   \[Etc.\]
+    
+
+  
+
+## [🛑](https://emojipedia.org/stop-sign/) Potential Blockers
+
+Example: 'Gathering quality feedback on the doc before publishing.'
+
+  
+
+*   \[Potential Blocker #1\]
+    
+
+*   \[Potential Blocker #2\]
+    
+
+*   \[Etc.\]
+    
+
+  
+
+## [⏲️](https://emojipedia.org/timer-clock/) Deadlines
+
+Example: 'This doc will be published by Thomas Melching by November 12th, 2022 at 5:00 PM PT.)
+
+  
+
+*   \[Project Deadline\]
+    
+
+  
+
+#### Requirement: Design Finalization
+
+**Owner:** Designer
+
+**Deadline:** Variable
+
+**Status:** Active
+
+**Notes:** Optimizable for mobile effectiveness
+
+#### Requirement: Home page
+
+**Owner:** Web Designer
+
+**Deadline:** 2 weeks
+
+**Status:** Active
+
+**Notes:** Optimizable for mobile effectiveness
+
+#### Requirement: Internal Pages
+
+**Owner:** Designer
+
+**Deadline:** 2 weeks
+
+**Status:** Active
+
+**Notes:** Optimizable for mobile effectiveness
+
+#### Requirement: Content and SEO
+
+**Owner:** Content Marketer
+
+**Deadline:** 4 weeks
+
+**Status:** Scheduled
+
+**Notes:** SEO friendly
+
+#### Requirement: Coding
+
+**Owner:** Developer
+
+**Deadline:** 8 weeks
+
+**Status:** Scheduled
+
+**Notes:** Platform compatible
+
+#### Requirement: Custom API Development
+
+**Owner:** Developer
+
+**Deadline:** PI at iterations
+
+**Status:** Scheduled
+
+**Notes:** Testing mode
+
+#### Requirement: Front end development
+
+**Owner:** Client Developer
+
+**Deadline:** PI at iterations
+
+**Status:** Scheduled
+
+**Notes:** Testing mode
+
+#### Requirement: Backend development
+
+**Owner:** Client Developer
+
+**Deadline:** PI at iterations
+
+**Status:** Scheduled
+
+**Notes:** Testing mode
+
+#### Requirement: Beta Testing
+
+**Owner:** Testers
+
+**Deadline:** PI at iterations
+
+**Status:** Scheduled
+
+**Notes:** Bug fixing for compatibility
+
+#### Requirement: Launch
+
+**Owner:** Stakeholders
+
+**Deadline:**
+
+**Status:** Scheduled
+
+**Notes:** Feedback for possible iterations
+
+  
+
+## [🥩](https://emojipedia.org/cut-of-meat/) Stakeholders
+
+Make a list of the key stakeholders for this project.
+
+  
+
+*   \[Project Owner\] - \[Name, Title\]
+    
+*   \[Developer\] - \[Name, Title\]
+    
+*   \[Etc.\]
+    
+
+  
+
+## [📚](https://emojipedia.org/books/) Reference materials
+
+Make a list of key documents and resources necessary to understand the project and its goals.
+
+  
+
+*   \[Project Reference Material #1\]
+    
+*   \[Project Reference Material #2\]
+    
+*   \[Etc.\]
