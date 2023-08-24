@@ -1,18 +1,8 @@
-Almanac  
 
-You need to enable JavaScript to run this app.
 
 # Project Plan
 
-#### How to use this template
-
-*   Follow, and then remove, the instructions and examples highlighted in yellow.
-    
-*   Add relevant information for your team/company.
-    
-*   Share your new doc with your team.
-    
-*   Enjoy the time you saved!
+---
     
 
 ## [**🛰️**](https://emojipedia.org/satellite/) Project Overview
