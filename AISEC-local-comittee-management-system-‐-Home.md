@@ -6,44 +6,16 @@
     
 
 ## [**🛰️**](https://emojipedia.org/satellite/) Project Overview
+---
 
 _Fill out the overview with a summary of each project component after they have been completed below._
 
-#### Project Goal
 
-What is the goal of the project? The goal should be as specific as possible.
-
-#### Scope
-
-What are the boundaries of this project? The scope of the project should be as specific as possible.
-
-#### Process
-
-Outline the specific process and order of events for implementing the plan: what, who, how, when, and where.
-
-#### Deliverables
-
-Explain exactly what will be delivered.
-
-#### Resources
-
-What are the necessary resources that you plan to use to deliver the final product? Include software, capital, tools, human resources, etc.
-
-#### Potential Blockers
-
-What factors might hinder your ability to complete the project on time? What will you do to mitigate those factors?
-
-#### Deadlines
-
-What are the specific deadlines for this project? They should include a specific date and time with each specific deliverable.
-
-#### Stakeholders
-
-Who is involved in this project? This should include who will be completing the project, what specific role each individual will play, who will benefit from the project being complete, and any other individual/team/company that is relevant to the planning, execution, and outcome of the project.
 
   
 
 ## [🥅](https://emojipedia.org/goal-net/) Project Goal
+---
 
 Example: 'Create a doc of a project plan template that includes all the relevant framework and all components required to run a successful project.
 
@@ -55,6 +27,7 @@ Example: 'Create a doc of a project plan template that includes all the relevant
   
 
 ## 🔭 Scope
+---
 
 Example: 'This doc will cover all components of running a successful project, with a template framework to allow the users to enter their own project information.
 
@@ -66,6 +39,7 @@ Example: 'This doc will cover all components of running a successful project, wi
   
 
 ## [✅](https://emojipedia.org/check-mark-button/) Process
+---
 
 **Stage 1: Research**
 
@@ -104,6 +78,7 @@ Example: 'This doc will cover all components of running a successful project, wi
   
 
 ## [🚚](https://emojipedia.org/delivery-truck/) Deliverables
+---
 
 Example: A published Almanac doc that is copyable and usable, and includes all components to complete a successful project.
 
@@ -121,6 +96,7 @@ Example: A published Almanac doc that is copyable and usable, and includes all c
   
 
 ## [🏗️](https://emojipedia.org/building-construction/) Resources
+---
 
 Example: 'One Growth Manager (Name), one developer (Name).
 
@@ -138,6 +114,7 @@ Example: 'One Growth Manager (Name), one developer (Name).
   
 
 ## [🛑](https://emojipedia.org/stop-sign/) Potential Blockers
+---
 
 Example: 'Gathering quality feedback on the doc before publishing.'
 
@@ -155,6 +132,7 @@ Example: 'Gathering quality feedback on the doc before publishing.'
   
 
 ## [⏲️](https://emojipedia.org/timer-clock/) Deadlines
+---
 
 Example: 'This doc will be published by Thomas Melching by November 12th, 2022 at 5:00 PM PT.)
 
