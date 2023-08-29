@@ -1,27 +1,12 @@
----
-layout: home
-permalink: index.html
-
-# Please update this with your repository name and title
-repository-name: e19-co227-AISEC-local-comittee-management-system
-title: AISEC local comittee management system
----
-
 [comment]: # "This is the standard layout for the project, but you can clean this and use your own template"
 
 # AISEC local comittee management system
 
 ---
 
-<!-- 
-This is a sample image, to show how to add images to your page. To learn more options, please refer [this](https://projects.ce.pdn.ac.lk/docs/faq/how-to-add-an-image/)
+<img src="https://github.com/cepdnaclk/e19-co227-aiesec-local-committee-manangement-system/blob/main/docs/images/AIESEC_logo_glow.png?raw=true" 
+ width="25%" height="25%" alt="Logo">
 
-![Sample Image](./images/sample.png)
- -->
-<!-- <div class="figure container">
-<img class="mx-auto d-block" src="./images/aiesec_logo.png" alt="Sample Image" width="300" />
-<!-- <p class="caption text-center">Aiesec</p> -->
-</div> -->
 
 ## Team
 -  e19275, Peeris M.S., [email](mailto:e19275@eng.pdn.ac.lk)
@@ -72,8 +57,8 @@ We noticed the following problems in current process which uses Google applicati
 
 ## Links
 
-- [Project Repository](https://github.com/cepdnaclk/{{ page.repository-name }}){:target="_blank"}
-- [Project Page](https://cepdnaclk.github.io/{{ page.repository-name}}){:target="_blank"}
+- [Project Repository](https://github.com/cepdnaclk/e19-co227-aiesec-local-committee-manangement-system)
+- [Project Page](https://cepdnaclk.github.io/e19-co227-aiesec-local-committee-manangement-system)
 - [Department of Computer Engineering](http://www.ce.pdn.ac.lk/)
 - [University of Peradeniya](https://eng.pdn.ac.lk/)
 
